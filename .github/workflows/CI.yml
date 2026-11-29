@@ -12,15 +12,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: "Checkout"
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
 
       - name: "Setup Node"
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@v7.1.0
         with:
           node-version-file: ".node-version"
 
       - name: "Cache NPM dependencies"
-        uses: actions/cache@v6
+        uses: actions/cache@v6.1.0
         with:
           path: "~/.npm"
           key: >-
@@ -50,7 +50,7 @@ jobs:
         ${{ steps.extract_playwright_version.outputs.playwright-version }}
     steps:
       - name: "Checkout"
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
 
       - name: "Extract @playwright/test version"
         id: extract_playwright_version
@@ -68,15 +68,15 @@ jobs:
         needs.get-playwright-version.outputs.playwright-version }}
     steps:
       - name: "Checkout"
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
 
       - name: "Setup Node"
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@v7.1.0
         with:
           node-version-file: ".node-version"
 
       - name: "Cache NPM dependencies"
-        uses: actions/cache@v6
+        uses: actions/cache@v6.1.0
         with:
           path: "~/.npm"
           key: >-
@@ -96,7 +96,7 @@ jobs:
         env:
           HOME: /root
 
-      - uses: actions/upload-artifact@v7
+      - uses: actions/upload-artifact@v7.0.2
         if: always()
         with:
           name: playwright-report
@@ -108,15 +108,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: "Checkout"
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
 
       - name: "Setup Node"
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@v7.1.0
         with:
           node-version-file: ".node-version"
 
       - name: "Cache NPM dependencies"
-        uses: actions/cache@v6
+        uses: actions/cache@v6.1.0
         with:
           path: "~/.npm"
           key: >-
