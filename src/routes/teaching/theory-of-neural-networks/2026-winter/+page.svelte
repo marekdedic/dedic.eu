@@ -199,7 +199,17 @@
               notebook
             </a>
           </td>
-          <td></td>
+          <td>
+            <a
+              href={asset(
+                "teaching/theory-of-neural-networks/2026-winter/04-recurrent-networks-and-text-models-solutions.ipynb",
+              )}
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              notebook
+            </a>
+          </td>
         </tr>
         <tr>
           <td>5</td>
@@ -210,8 +220,27 @@
             based on random walks, analogies with text processing, convolutions
             on graphs
           </td>
-          <td></td>
-          <td></td>
+          <td>
+            <a
+              href={asset(
+                "teaching/theory-of-neural-networks/2026-winter/05-graph-neural-networks-presentation/05-graph-neural-networks-presentation.pdf",
+              )}
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              slides
+            </a>,
+            <a
+              href={asset(
+                "teaching/theory-of-neural-networks/2026-winter/05-graph-neural-networks.ipynb",
+              )}
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              notebook
+            </a>
+          </td>
+          <td>N/A</td>
         </tr>
       </tbody>
     </table>
