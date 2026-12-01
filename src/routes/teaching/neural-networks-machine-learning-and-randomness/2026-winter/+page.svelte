@@ -244,7 +244,7 @@
         </tr>
         <tr>
           <td>5</td>
-          <td>2026-12-02</td>
+          <td>2026-12-16</td>
           <td>bayesian methods</td>
           <td>
             bayes theorem, maximum likelihood estimation vs. maximum
@@ -262,14 +262,6 @@
               notebook
             </a>
           </td>
-          <td></td>
-        </tr>
-        <tr>
-          <td>6</td>
-          <td>2026-12-16</td>
-          <td></td>
-          <td></td>
-          <td></td>
           <td></td>
         </tr>
       </tbody>
