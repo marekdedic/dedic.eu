@@ -87,7 +87,7 @@
     "playwright": "^1.65.1",
     "postcss": "^8.5.34",
     "postcss-html": "^2.0.1",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "prettier-plugin-svelte": "^4.2.0",
     "prismjs-bibtex": "^2.1.0",
     "rimraf": "^6.1.4",
