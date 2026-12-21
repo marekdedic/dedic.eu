@@ -101,7 +101,7 @@
     "svelte-sitemap": "^4.1.3",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.76.0",
-    "vite": "^8.4.2",
+    "vite": "^8.4.4",
     "vite-plugin-prismjs": "^0.0.11"
   }
 }
