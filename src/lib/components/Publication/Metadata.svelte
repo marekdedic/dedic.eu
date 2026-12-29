@@ -46,11 +46,11 @@
 </script>
 
 {#if formattedDate !== undefined}
-  <div class:inline>{formattedDate}</div>
+  <div class={{ inline }}>{formattedDate}</div>
 {/if}
-<div class:inline>
+<div class={{ inline }}>
   {#each tags as tag, i (i)}
-    <div class="tag" class:inline>{tag}</div>
+    <div class={["tag", { inline }]}>{tag}</div>
   {/each}
 </div>
 

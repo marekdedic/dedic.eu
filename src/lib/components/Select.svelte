@@ -26,9 +26,7 @@
 {/if}
 <div class="wrapper">
   <button
-    class="current"
-    class:changeable
-    class:open
+    class={["current", { changeable, open }]}
     onclick={(): void => {
       if (changeable) {
         open = !open;
@@ -45,8 +43,7 @@
     <div class="options">
       {#each Object.entries(options) as [key, label] (key)}
         <button
-          class="option"
-          class:selected={key === current}
+          class={["option", { selected: key === current }]}
           aria-current={key === current}
           onclick={(): void => {
             open = false;

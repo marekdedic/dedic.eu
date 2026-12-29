@@ -76,8 +76,10 @@
         <Metadata {date} {tags} />
       </div>
       <div
-        class:one-column={previewImage !== undefined}
-        class:two-column={previewImage === undefined}
+        class={{
+          "one-column": previewImage !== undefined,
+          "two-column": previewImage === undefined,
+        }}
       >
         <Title {id}>{title}</Title>
         <div class="authors">
