@@ -93,13 +93,12 @@
   }
 </script>
 
-<div class:tabbed={tabs.length > 1}>
+<div class={{ tabbed: tabs.length > 1 }}>
   {#if tabs.length > 1}
     <div class="tabs" role="tablist">
       {#each tabs as tab, index (tab.language ?? index)}
         <button
-          class="tab"
-          class:active={index === active}
+          class={["tab", { active: index === active }]}
           aria-selected={index === active}
           onclick={(): void => {
             active = index;
@@ -124,7 +123,7 @@
     </button>
   {/if}
   <!-- eslint-disable svelte/no-at-html-tags -->
-  <div class="code" class:with-line-numbers={lineNumbers}>
+  <div class={["code", { "with-line-numbers": lineNumbers }]}>
     <code>
       {#each codeLines as line, index (index)}{#if lineNumbers}<span
             class="line-number"

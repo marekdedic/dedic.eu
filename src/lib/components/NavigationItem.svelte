@@ -16,7 +16,7 @@
 
 <li>
   <!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- Already resolved -->
-  <a class:active {href} {onclick}>
+  <a class={{ active }} {href} {onclick}>
     {title}
   </a>
 </li>

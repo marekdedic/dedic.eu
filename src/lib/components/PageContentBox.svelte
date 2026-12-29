@@ -9,7 +9,7 @@
   let { children, leftSidePanel = false }: Props = $props();
 </script>
 
-<div class:left-side-panel={leftSidePanel}>
+<div class={{ "left-side-panel": leftSidePanel }}>
   {@render children()}
 </div>
 
